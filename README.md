@@ -1,0 +1,1 @@
+Words is a data displaying tool that takes youtube transcripts and graphs the frequencies of each word in the video.
