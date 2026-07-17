@@ -1,19 +1,20 @@
 import re
 from youtube_transcript_api import YouTubeTranscriptApi
 import pandas as pd
+from wordfreq import zipf_frequency
+
+
 
 #dataset to populate
 videos = pd.read_csv('speeches.csv')
 
-print(videos)
-'''
 data = []
+index = 0
 for video in videos:
-    url = 'https://www.youtube.com/watch?v=WI9fbbQ-aTo'
+
+    video_id = videos.at[index,'video_id']
 
     #fetch transcript using yttranscriptapi (notably just the conventional, english "words")
-
-    video_id = url.split("v=")[1].split("&")[0]
 
     transcript = YouTubeTranscriptApi().fetch(video_id)
 
@@ -36,13 +37,17 @@ for video in videos:
                     break
             if c == 0:
                 data.append([word,1])
+    
+    index+=1
 
-
-
-
+for d in data:
+    if (zipf_frequency(d[0],'en',wordlist='large')) > 7:
+        d = d[0],0
+    
 df = pd.DataFrame(data)
 df.columns = ['word','count']
 sorted = df.sort_values(by='count',ascending=False)
-print(sorted)
 
-'''
+sorted.to_csv('sorted.csv',index=False)
+
+
