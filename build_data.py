@@ -40,10 +40,6 @@ for video in videos:
     
     index+=1
 
-for d in data:
-    if (zipf_frequency(d[0],'en',wordlist='large')) > 7:
-        d = d[0],0
-    
 df = pd.DataFrame(data)
 df.columns = ['word','count']
 sorted = df.sort_values(by='count',ascending=False)
