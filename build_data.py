@@ -1,9 +1,6 @@
 import re
 from youtube_transcript_api import YouTubeTranscriptApi
 import pandas as pd
-from wordfreq import zipf_frequency
-
-
 
 #dataset to populate
 videos = pd.read_csv('speeches.csv')
@@ -25,18 +22,19 @@ for video in videos:
     #parse words to a pandas dataframe where we count the frequency given the transcript
 
     for word in words:
+        w = word.lower()
         if len(data) == 0:
-            data.append([word,1])
+            data.append([w,1])
         else:
             c = 0
             for i in range(0,len(data)):
-                if data[i][0] == word:
+                if data[i][0] == w:
                     j = data[i][1]
-                    data[i] = ([word, j+1])
+                    data[i] = ([w, j+1])
                     c+=1
                     break
             if c == 0:
-                data.append([word,1])
+                data.append([w,1])
     
     index+=1
 #send data to csv for processing in other tools

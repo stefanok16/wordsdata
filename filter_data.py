@@ -26,7 +26,7 @@ for i in range(0,len(data)):
     
 #friendlier data structure for graphing
 data = pd.DataFrame(d)
-
+data.columns = ['word','ratio']
 fsorted = data.sort_values(by='count',ascending=False)
 
 fsorted.to_csv('fsorted.csv',index=False)
