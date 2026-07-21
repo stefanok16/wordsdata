@@ -1,14 +1,4 @@
-Words is a data displaying tool that takes youtube transcripts and graphs the frequencies of each word in the video.
-
-Use:
-
-Step 1: install dependencies (pip install dependencies.txt)
-
-
-Step 2: run build_data.py. This will give you a csv file with the data to be visualized.
-
-Step 3: run display_data.py
-
+"What did he say?" is a data displaying tool that takes youtube transcripts and graphs a frequency ratio of each word across hundreds to thousands of videos on a given topic or person. 
 
 My thought process
 
@@ -25,4 +15,11 @@ I'm first intending to design a way to process transcripts to actual data.
 I'm next intending to find a one shot way to fetch 100s or 1000s of videos from an individual to get a larger dataset. I'd like to implement some way to omit redundancy as often multiple videos can exist for the same speech.
 
 Finally, I'd like to find a way to display that data that we collect. What I'd also like to take into consideration is that its very much likely that the words "and", "the", and "I" will be the top words. But we dont really care about those because everyone says them. So I'd like to graph perhaps on the y axis the frequency of which the individual says this word and on the x axis the common-ness of that word in conventional english.
+
+7/20/26
+
+Various implementations have gone underway. First off, we got our "one shot" way to fetch 100s of videos through the youtube search api. Next thoughts: omitting redundancy & shortform content.
+
+Then, we got the data filtering practically sorted out for the time being using wordfreq and zipf frequencies. 
+
 
