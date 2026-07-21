@@ -22,4 +22,10 @@ Various implementations have gone underway. First off, we got our "one shot" way
 
 Then, we got the data filtering practically sorted out for the time being using wordfreq and zipf frequencies. 
 
+To add: 
+
+User interfacing: CLI tool? We can ask the user what topic they want to search and how recent they want to search etc. Something of that sort. 
+
+
+
 
