@@ -39,7 +39,7 @@ for video in videos:
                 data.append([word,1])
     
     index+=1
-
+#send data to csv for processing in other tools
 df = pd.DataFrame(data)
 df.columns = ['word','count']
 sorted = df.sort_values(by='count',ascending=False)

@@ -2,7 +2,7 @@
 from googleapiclient.discovery import build
 import csv
 import os
-from dotenv import load_dotenv, dotenv_values 
+from dotenv import load_dotenv
 
 load_dotenv() 
 
@@ -53,7 +53,7 @@ youtube = build(
 
 def score_video(item):
     """
-    Assigns a quality score based on title/description.
+    Assigns a quality score based on title/description
     """
 
     text = (
