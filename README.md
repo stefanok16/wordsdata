@@ -26,6 +26,13 @@ To add:
 
 User interfacing: CLI tool? We can ask the user what topic they want to search and how recent they want to search etc. Something of that sort. 
 
+Final results from the csv file and running display data:
+
+X axis: words that have been said. Y axis: frequency based on ratio
+
+ratio r = log10(# times word said * constant / 10^(zipf frequency))
+
+<img width="640" height="480" alt="output" src="https://github.com/user-attachments/assets/f12f1c5b-4e3e-4a62-921e-cf13d59b1656" />
 
 
 
