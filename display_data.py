@@ -9,8 +9,6 @@ labels = top['word']
 sizes = top['ratio']
 
 plt.bar(labels,sizes)
-plt.xticks(rotation=90, ha="right",fontsize=10)
+plt.xticks(rotation=90, ha="right",fontsize=8)
 plt.tight_layout()
 plt.show()
-
-
