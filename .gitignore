@@ -1,3 +1,4 @@
 .env
-*.csv
+sorted.csv
+speeches.csv
 test.py
